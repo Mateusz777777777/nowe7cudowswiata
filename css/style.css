@@ -1,0 +1,121 @@
+* { box-sizing: border-box; }
+
+body { margin: 0; font-family: Georgia, serif; line-height: 1.6; color: saddlebrown; background-color: oldlace; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: teal; }
+a:hover { color: sienna; }
+h1, h2, h3 { color: sienna; }
+h2 { border-bottom: 3px solid goldenrod; }
+
+.naglowek { background-color: saddlebrown; color: white; }
+.logo { display: flex; align-items: center; gap: 12px; padding: 12px; text-decoration: none; }
+.logo-obraz { width: 56px; height: 56px; border-radius: 50%; background-color: white; animation: bujaj 3s ease-in-out infinite; }
+.logo-tekst { font-size: 1.6em; font-weight: bold; text-transform: uppercase; background: linear-gradient(90deg, gold, white, orange, gold); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: przelew 5s linear infinite; }
+
+@keyframes bujaj {
+  0% { transform: rotate(-6deg) scale(1); }
+  50% { transform: rotate(6deg) scale(1.1); }
+  100% { transform: rotate(-6deg) scale(1); }
+}
+@keyframes przelew { to { background-position: 300% 0; } }
+
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.menu a { display: block; color: white; text-decoration: none; font-weight: bold; }
+.menu a:hover { background-color: sienna; }
+.menu a[aria-current="page"] { background-color: goldenrod; color: saddlebrown; }
+.menu-przelacznik, .menu-burger { display: none; }
+
+.tresc { padding: 12px; }
+.sekcja { background-color: white; border-radius: 10px; padding: 12px 18px; margin-bottom: 16px; }
+
+.galeria { position: relative; width: 100%; max-width: 640px; aspect-ratio: 8 / 5; overflow: hidden; border-radius: 10px; background-color: black; margin: 0 auto 16px; }
+.galeria figure { position: absolute; top: 0; left: 0; width: 100%; height: 100%; margin: 0; opacity: 0; animation: pokaz 28s infinite; }
+.galeria figure:nth-child(2) { animation-delay: 4s; }
+.galeria figure:nth-child(3) { animation-delay: 8s; }
+.galeria figure:nth-child(4) { animation-delay: 12s; }
+.galeria figure:nth-child(5) { animation-delay: 16s; }
+.galeria figure:nth-child(6) { animation-delay: 20s; }
+.galeria figure:nth-child(7) { animation-delay: 24s; }
+.galeria img { width: 100%; height: 100%; object-fit: cover; }
+.galeria figcaption { position: absolute; left: 0; bottom: 0; padding: 6px 14px; color: white; background-color: saddlebrown; font-weight: bold; }
+
+@keyframes pokaz {
+  0% { opacity: 0; }
+  3% { opacity: 1; }
+  14% { opacity: 1; }
+  17% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.karty { display: grid; gap: 14px; grid-template-columns: 1fr; list-style: none; margin: 0; padding: 0; }
+.karta { background-color: cornsilk; border: 2px solid wheat; border-radius: 10px; overflow: hidden; }
+.karta img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; }
+.karta h3 { margin: 8px 12px 2px; font-size: 1.1em; }
+.karta h3 a { text-decoration: none; }
+.karta p { margin: 0 12px 12px; }
+
+.tabela-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-weight: bold; color: teal; }
+th, td { border: 1px solid tan; padding: 8px; text-align: left; }
+th { background-color: cornsilk; }
+.gora th { background-color: teal; color: white; }
+tr:nth-child(even) { background-color: lightyellow; }
+.dol td { background-color: wheat; font-style: italic; }
+
+video { display: block; width: 100%; max-width: 640px; border-radius: 10px; background-color: black; }
+.mapa iframe { width: 100%; height: 320px; border: 0; }
+
+.spis { background-color: wheat; border-radius: 10px; padding: 4px 18px; }
+.opis img { width: 100%; max-width: 480px; aspect-ratio: 8 / 5; object-fit: cover; border-radius: 10px; }
+.do-gory { text-align: right; }
+.przejscia { text-align: center; font-weight: bold; }
+
+fieldset { border: 2px solid wheat; border-radius: 10px; margin-bottom: 14px; }
+legend { font-weight: bold; color: teal; }
+input[type="text"], input[type="number"], select, textarea { width: 100%; max-width: 420px; padding: 6px; font: inherit; border: 2px solid tan; }
+.przyciski { display: flex; gap: 12px; }
+.przyciski button { font: inherit; font-weight: bold; padding: 10px 26px; border: 0; border-radius: 6px; color: white; cursor: pointer; }
+.btn-wyslij { background-color: teal; }
+.btn-wyczysc { background-color: sienna; }
+
+.stopka { background-color: saddlebrown; color: wheat; text-align: center; padding: 12px; }
+.stopka p { margin: 4px 0; }
+
+.ciekawostka { background-color: lightyellow; border-left: 6px solid goldenrod; padding: 8px 14px; margin-bottom: 16px; }
+.tylko-komputer { display: none; }
+
+@media (max-width: 599px) {
+  .ciekawostka { display: none; }
+  .logo-tekst { font-size: 1.2em; }
+  .menu-burger { display: block; margin: 0 12px 12px; padding: 10px; background-color: goldenrod; color: saddlebrown; font-weight: bold; text-align: center; cursor: pointer; }
+  .menu-burger::before { content: "☰ "; }
+  .menu ul { display: none; }
+  .menu-przelacznik:checked ~ ul { display: block; }
+  .menu li { border-top: 1px solid white; }
+  .menu a { padding: 14px 18px; }
+}
+
+@media (min-width: 600px) and (max-width: 1199px) {
+  .naglowek { text-align: center; }
+  .logo { justify-content: center; }
+  .logo-tekst { font-size: 2em; }
+  .menu ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 12px 14px; }
+  .menu a { padding: 8px 20px; border: 2px solid goldenrod; border-radius: 30px; }
+  .menu a:hover { background-color: goldenrod; color: saddlebrown; }
+  .tresc { padding: 20px 32px; }
+  .karty { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1200px) {
+  .naglowek { position: fixed; top: 0; left: 0; bottom: 0; width: 270px; overflow-y: auto; }
+  .logo { flex-direction: column; text-align: center; padding: 20px 12px; }
+  .logo-obraz { width: 120px; height: 120px; }
+  .menu a { padding: 10px 22px; border-left: 6px solid saddlebrown; }
+  .menu a:hover { border-left-color: gold; }
+  main, .stopka { margin-left: 270px; }
+  .tresc { padding: 30px 48px; }
+  .uklad-dwa { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
+  .karty { grid-template-columns: 1fr 1fr 1fr; }
+  .tylko-komputer { display: block; }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Mateusz Druchniak">
+<meta name="description" content="Krótka ankieta o nowych 7 cudach świata.">
+<meta name="keywords" content="nowe 7 cudów świata, 2007, Wielki Mur Chiński, Petra, Chrystus Odkupiciel, Machu Picchu, Chichén Itzá, Koloseum, Tadż Mahal">
+<meta name="robots" content="index, follow">
+<title>Ankieta – Nowe 7 cudów świata</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="naglowek">
+  <a class="logo" href="index.html" aria-label="Nowe 7 cudów świata – strona główna">
+    <img class="logo-obraz" src="media/logo.png" width="240" height="240" alt="">
+    <span class="logo-tekst">Nowe 7 cudów świata</span>
+  </a>
+  <nav class="menu" aria-label="Menu główne">
+    <input type="checkbox" id="menu-p" class="menu-przelacznik">
+    <label for="menu-p" class="menu-burger">Menu</label>
+    <ul><li><a href="index.html">Strona główna</a></li><li><a href="mur.html">Wielki Mur</a></li><li><a href="petra.html">Petra</a></li><li><a href="chrystus.html">Chrystus Odkupiciel</a></li><li><a href="machu-picchu.html">Machu Picchu</a></li><li><a href="chichen-itza.html">Chichén Itzá</a></li><li><a href="koloseum.html">Koloseum</a></li><li><a href="tadz-mahal.html">Tadż Mahal</a></li><li><a href="ankieta.html" aria-current="page">Ankieta</a></li></ul>
+  </nav>
+</header>
+<main class="tresc">
+
+<section class="sekcja">
+  <h1>Ankieta: który cud lubisz najbardziej?</h1>
+  <p>Wypełnij krótką ankietę. Najpierw możesz przeczytać o cudach w menu po lewej lub na górze strony, albo zacząć od <a href="index.html#cuda">strony głównej</a>.</p>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Dane</legend>
+      <p><label for="imie">Imię:</label><br><input type="text" id="imie" name="imie" required maxlength="40" autocomplete="given-name"></p>
+      <p><label for="wiek">Wiek:</label><br><input type="number" id="wiek" name="wiek" min="6" max="99" value="15"></p>
+    </fieldset>
+    <fieldset>
+      <legend>Czy chciał(a)byś odwiedzić któryś z cudów?</legend>
+      <p><input type="radio" id="tak" name="podroz" value="tak" required> <label for="tak">Tak, koniecznie</label></p>
+      <p><input type="radio" id="moze" name="podroz" value="moze"> <label for="moze">Może kiedyś</label></p>
+      <p><input type="radio" id="nie" name="podroz" value="nie"> <label for="nie">Raczej nie</label></p>
+    </fieldset>
+    <fieldset>
+      <legend>Twój ulubiony cud</legend>
+      <p><label for="ulubiony">Wybierz z listy:</label><br>
+      <select id="ulubiony" name="ulubiony"><option value="">– wybierz –</option><option value="mur">Wielki Mur Chiński</option><option value="petra">Petra</option><option value="chrystus">Chrystus Odkupiciel</option><option value="machu-picchu">Machu Picchu</option><option value="chichen-itza">Chichén Itzá</option><option value="koloseum">Koloseum</option><option value="tadz-mahal">Tadż Mahal</option></select></p>
+    </fieldset>
+    <fieldset>
+      <legend>Skąd znasz cuda świata? (możesz zaznaczyć kilka)</legend>
+      <p><input type="checkbox" id="szkola" name="zrodlo" value="szkola"> <label for="szkola">ze szkoły</label></p>
+      <p><input type="checkbox" id="internet" name="zrodlo" value="internet"> <label for="internet">z internetu</label></p>
+      <p><input type="checkbox" id="ksiazki" name="zrodlo" value="ksiazki"> <label for="ksiazki">z książek</label></p>
+      <p><input type="checkbox" id="film" name="zrodlo" value="film"> <label for="film">z filmów i gier</label></p>
+    </fieldset>
+    <fieldset>
+      <legend>Opinia</legend>
+      <p><label for="opinia">Co sądzisz o tej stronie?</label><br><textarea id="opinia" name="opinia" rows="4" maxlength="400"></textarea></p>
+    </fieldset>
+    <div class="przyciski">
+      <button type="submit" class="btn-wyslij">Wyślij</button>
+      <button type="reset" class="btn-wyczysc">Wyczyść</button>
+    </div>
+  </form>
+</section>
+
+</main>
+<footer class="stopka">
+  <p>Autor strony: <strong>Mateusz Druchniak</strong>, klasa 2</p>
+</footer>
+</body>
+</html>
